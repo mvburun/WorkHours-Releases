@@ -11,10 +11,10 @@
       "iconURL": "https://raw.githubusercontent.com/mvburun/WorkHours-Releases/main/icon.png",
       "versions": [
         {
-          "version": "0.1.17",
-          "date": "2026-12-28T23:25:59Z",
-          "downloadURL": "https://github.com/mvburun/WorkHours-Releases/releases/download/v0.1.17/WorkHours-unsigned.ipa",
-          "size": 624130,
+          "version": "0.1.19",
+          "date": "2026-12-29T07:37:17Z",
+          "downloadURL": "https://github.com/mvburun/WorkHours-Releases/releases/download/v0.1.19/WorkHours-unsigned.ipa",
+          "size": 614769,
           "minOSVersion": "17.0"
         }
       ]
